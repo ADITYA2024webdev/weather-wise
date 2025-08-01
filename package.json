@@ -1,0 +1,32 @@
+{
+  "name": "weather-wise",
+  "version": "1.0.0",
+  "description": "A modern, interactive weather application landing page",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "dev": "npx http-server -p 3000 -c-1 -o",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Deploy to your preferred hosting platform'"
+  },
+  "keywords": [
+    "weather",
+    "webapp",
+    "pwa",
+    "responsive",
+    "modern"
+  ],
+  "author": "Weather Wise Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/weather-wise.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/weather-wise/issues"
+  },
+  "homepage": "https://yourusername.github.io/weather-wise"
+}
